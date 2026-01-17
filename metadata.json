@@ -1,0 +1,9 @@
+{
+  "name": "Fast & Furious Chat Zone (FC Zone)",
+  "description": "A high-performance, encrypted messaging application with video calling, group chats, and secret messaging features, featuring a sleek racing-inspired UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
